@@ -6863,6 +6863,8 @@ dotnet/maui,42490,2026-12-26T06:16:14Z,kubaflo
 dotnet/maui,42492,2026-12-26T06:16:21Z,kubaflo
 dotnet/maui,42494,2026-12-26T06:16:28Z,kubaflo
 dotnet/maui,42502,2026-12-26T09:21:02Z,kubaflo
+dotnet/maui,42540,2026-12-26T15:33:01Z,kubaflo
+dotnet/maui,42571,2026-12-27T09:51:26Z,kubaflo
 dotnet/roslyn,3472,2026-06-16T12:24:08Z,hez2010
 dotnet/roslyn,22984,2026-08-20T21:24:45Z,benmvp
 dotnet/roslyn,24621,2025-03-12T19:25:48Z,IDisposable
@@ -18228,6 +18230,7 @@ dotnet/runtime,139687,2026-12-24T22:09:25Z,ximicpp
 dotnet/runtime,139689,2026-12-22T05:50:14Z,jkotas
 dotnet/runtime,139701,2026-12-22T08:10:08Z,pavelsavara
 dotnet/runtime,139707,2026-12-22T18:55:17Z,AndyAyersMS
+dotnet/runtime,139711,2026-12-27T07:32:18Z,jkotas
 dotnet/runtime,139712,2026-12-22T12:39:23Z,jkotas
 dotnet/runtime,139720,2026-12-22T13:36:52Z,jkotas
 dotnet/runtime,139722,2026-12-22T18:25:20Z,jkoritzinsky
@@ -18259,8 +18262,13 @@ dotnet/runtime,139866,2026-12-25T06:37:24Z,jkotas
 dotnet/runtime,139870,2026-12-25T12:52:07Z,jkotas
 dotnet/runtime,139875,2026-12-26T00:24:37Z,jkotas
 dotnet/runtime,139878,2026-12-25T20:50:03Z,jkotas
+dotnet/runtime,139881,2026-12-26T15:02:00Z,adamsitnik
+dotnet/runtime,139882,2026-12-26T15:11:59Z,adamsitnik
 dotnet/runtime,139884,2026-12-25T23:10:50Z,jkotas
 dotnet/runtime,139890,2026-12-26T02:09:32Z,EgorBo
+dotnet/runtime,139893,2026-12-27T00:45:29Z,rcj1
+dotnet/runtime,139908,2026-12-26T23:28:51Z,jkotas
+dotnet/runtime,139910,2026-12-27T03:47:35Z,MichalPetryka
 microsoft/aspire,2858,2025-08-29T00:33:17Z,KirillOsenkov
 microsoft/aspire,5066,2025-03-04T04:03:34Z,danmoseley
 microsoft/aspire,5277,2025-03-04T04:04:00Z,danmoseley
@@ -23328,6 +23336,7 @@ microsoft/aspire,23496,2026-12-23T03:14:21Z,aspire-repo-bot[bot]
 microsoft/aspire,23522,2026-12-23T17:56:51Z,aspire-repo-bot[bot]
 microsoft/aspire,23531,2026-12-23T19:39:03Z,adamint
 microsoft/aspire,23541,2026-12-24T02:28:34Z,JamesNK
+microsoft/aspire,23593,2026-12-26T18:32:40Z,aspire-repo-bot[bot]
 microsoft/vcpkg,1948,2026-04-15T08:19:16Z,lotigara
 microsoft/vcpkg,15784,2025-05-06T23:18:51Z,Sjoeborg
 microsoft/vcpkg,19740,2025-08-06T09:45:23Z,dg0yt
@@ -26624,6 +26633,7 @@ microsoft/vcpkg,55874,2026-12-22T22:26:07Z,BillyONeal
 microsoft/vcpkg,55882,2026-12-23T02:32:49Z,BillyONeal
 microsoft/vcpkg,55883,2026-12-23T02:47:39Z,BillyONeal
 microsoft/vcpkg,55887,2026-12-20T17:14:05Z,BillyONeal
+microsoft/vcpkg,55888,2026-12-27T01:02:36Z,BillyONeal
 microsoft/vcpkg,55891,2026-12-23T02:43:25Z,BillyONeal
 microsoft/vcpkg,55898,2026-12-24T20:16:59Z,BillyONeal
 microsoft/vcpkg,55903,2026-12-21T07:25:09Z,microsoft-github-policy-service[bot]
